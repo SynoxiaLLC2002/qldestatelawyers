@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queensland Estate Lawyers - Estate Administration in Brisbane</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #7b8a8b;
+            --accent: #3498db;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+            --success: #27ae60;
+            --spacing-sm: 0.5rem;
+            --spacing-md: 1rem;
+            --spacing-lg: 2rem;
+            --spacing-xl: 4rem;
+            --border-radius: 4px;
+            --shadow: 0 2px 10px rgba(0,0,0,0.1);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: #f9f9f9;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+
+        header {
+            background-color: white;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--spacing-md) 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav li {
+            margin-left: var(--spacing-lg);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.9)), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: var(--spacing-xl) 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-md);
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto var(--spacing-lg);
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: white;
+            padding: 12px 30px;
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        section {
+            padding: var(--spacing-xl) 0;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: var(--spacing-lg);
+            color: var(--primary);
+            position: relative;
+            padding-bottom: var(--spacing-sm);
+        }
+
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent);
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin: var(--spacing-md) 0 var(--spacing-sm);
+            color: var(--primary);
+        }
+
+        .page {
+            background-color: white;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            padding: var(--spacing-lg);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-lg);
+        }
+
+        .service-card {
+            background-color: var(--light);
+            border-radius: var(--border-radius);
+            padding: var(--spacing-lg);
+            transition: var(--transition);
+            border-left: 4px solid var(--accent);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .service-card h3 {
+            color: var(--primary);
+            margin-top: 0;
+        }
+
+        .process-steps {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-top: var(--spacing-lg);
+        }
+
+        .step {
+            flex: 0 0 18%;
+            text-align: center;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background-color: var(--accent);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto var(--spacing-sm);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .why-us-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-lg);
+        }
+
+        .feature {
+            text-align: center;
+            padding: var(--spacing-md);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .faq-item {
+            margin-bottom: var(--spacing-md);
+            border-bottom: 1px solid #eee;
+            padding-bottom: var(--spacing-md);
+        }
+
+        .faq-question {
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: var(--spacing-sm);
+            color: var(--primary);
+        }
+
+        .testimonial {
+            background-color: var(--light);
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius);
+            margin-bottom: var(--spacing-md);
+            position: relative;
+        }
+
+        .testimonial:before {
+            content: '"';
+            font-size: 4rem;
+            color: var(--accent);
+            position: absolute;
+            top: -10px;
+            left: 10px;
+            opacity: 0.3;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            margin-top: var(--spacing-sm);
+            color: var(--primary);
+        }
+
+        .contact-info {
+            background-color: var(--primary);
+            color: white;
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius);
+            margin-top: var(--spacing-lg);
+        }
+
+        footer {
+            background-color: var(--dark);
+            color: white;
+            text-align: center;
+            padding: var(--spacing-lg) 0;
+            margin-top: var(--spacing-xl);
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                margin-top: var(--spacing-md);
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            nav li {
+                margin: 0 var(--spacing-sm) var(--spacing-sm);
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .process-steps {
+                flex-direction: column;
+            }
+
+            .step {
+                flex: 0 0 100%;
+                margin-bottom: var(--spacing-lg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Queensland Estate Lawyers</div>
+                <nav>
+                    <ul>
+                        <li><a href="#intro">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#process">Process</a></li>
+                        <li><a href="#why-us">Why Choose Us</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="intro">
+        <div class="container">
+            <h1>Navigating Estate Administration in Brisbane? Let Us Guide You with Compassion and Expertise.</h1>
+            <p>The passing of a loved one is an emotionally challenging time, and the subsequent legal responsibilities of managing their estate can feel overwhelming. At Queensland Estate Lawyers, we are here to shoulder the burden of estate administration for you. As dedicated Brisbane lawyers specializing in probate and estate matters, we provide clear, compassionate, and expert legal guidance to executors, administrators, and beneficiaries, ensuring your loved one's wishes are honoured and the process is handled with the utmost care and professionalism.</p>
+            <a href="#contact" class="btn">Schedule a Confidential Consultation</a>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2>Our Estate Administration Services in Brisbane</h2>
+            <p>When you are appointed as an executor or need to manage an estate without a will, the path forward involves specific legal procedures. Our firm <a href="https://qldestatelawyers.com.au/">https://qldestatelawyers.com.au/</a> offers a complete suite of services to manage every aspect of estate administration in Queensland.</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Grant of Probate</h3>
+                    <p>A Grant of Probate is the Supreme Court's official recognition of a Will's validity and the executor's authority to administer the estate. We manage the entire process, including:</p>
+                    <ul>
+                        <li><strong>Initial Assessment:</strong> Reviewing the Will to confirm its validity and your role as executor.</li>
+                        <li><strong>Document Preparation:</strong> Preparing the detailed application, including the affidavit of execution and search, and the estate's asset and liability schedule.</li>
+                        <li><strong>Lodgement & Liaison:</strong> Filing the application with the Brisbane Supreme Court and managing all communications.</li>
+                        <li><strong>Obtaining the Grant:</strong> Securing the official Grant of Probate, allowing you to legally access and distribute the deceased's assets.</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Letters of Administration</h3>
+                    <p>When a person dies without a valid Will (intestate), an administrator must be appointed. We assist eligible next-of-kin through the process of obtaining Letters of Administration, which includes:</p>
+                    <ul>
+                        <li><strong>Identifying the Administrator:</strong> Advising on who, under Queensland law, has the priority to apply.</li>
+                        <li><strong>Complex Application Process:</strong> Preparing the necessary affidavits and documentation to satisfy the court's requirements.</li>
+                        <li><strong>Securing Authority:</strong> Obtaining the Letters of Administration, granting the legal right to deal with the estate's assets.</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Estate Administration Full Support</h3>
+                    <p>Beyond obtaining the necessary Grant, the practical administration of an estate is a detailed task. We provide end-to-end support:</p>
+                    <ul>
+                        <li><strong>Asset Collection & Valuation:</strong> Assisting in locating and professionally valuing all assets, including property, shares, and bank accounts.</li>
+                        <li><strong>Liability Management:</strong> Identifying and settling all outstanding debts and liabilities of the estate.</li>
+                        <li><strong>Final Tax Returns:</strong> Coordinating with accountants to prepare and lodge the deceased's final tax return.</li>
+                        <li><strong>Distribution to Beneficiaries:</strong> Ensuring the clear and correct distribution of assets to all beneficiaries as per the Will or intestacy laws.</li>
+                        <li><strong>Estate Accounting:</strong> Preparing detailed financial records for the estate, providing transparency for all parties involved.</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Contesting & Defending a Will (Testamentary Disputes)</h3>
+                    <p>Disputes can arise regarding the validity of a Will or the provision made for eligible persons. We provide robust representation in:</p>
+                    <ul>
+                        <li><strong>Family Provision Claims:</strong> Assisting eligible individuals (spouses, children, dependents) who have not been adequately provided for in a Will or under intestacy rules.</li>
+                        <li><strong>Will Validity Challenges:</strong> Handling disputes where a Will may be invalid due to lack of capacity, undue influence, or improper execution.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process">
+        <div class="container">
+            <h2>Your Clear Path Through Estate Administration</h2>
+            <p>We believe in demystifying the legal process. Our approach is structured, transparent, and designed to minimise your stress.</p>
+            
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>The Initial Consultation</h3>
+                    <p>We begin with a compassionate, no-obligation discussion to understand your unique situation, explain your role, and outline the steps, timelines, and potential challenges.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Document Collection & Assessment</h3>
+                    <p>We will guide you in gathering all necessary documents, such as the Death Certificate, the original Will (if one exists), and all financial records of the deceased.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Application Preparation & Lodgement</h3>
+                    <p>Our team meticulously prepares all required legal documents and lodges the application for a Grant of Probate or Letters of Administration with the Supreme Court in Brisbane.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Asset Management & Debt Settlement</h3>
+                    <p>Once the Grant is received, we assist you in collecting assets, paying any outstanding debts, and managing the estate's finances with precision.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <h3>Final Distribution & Reporting</h3>
+                    <p>After all debts are cleared and the mandatory waiting period has elapsed, we oversee the final distribution of assets to the beneficiaries and prepare the final estate accounts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-us">
+        <div class="container">
+            <h2>The Brisbane Estate Administration Experts</h2>
+            <p>In a sensitive area of law like estate administration, choosing the right legal partner is crucial. Here's why families and executors in Brisbane trust us.</p>
+            
+            <div class="why-us-grid">
+                <div class="feature">
+                    <div class="feature-icon">⚖️</div>
+                    <h3>Deep Queensland Expertise</h3>
+                    <p>Our practice is focused exclusively on Queensland succession law. We have an in-depth understanding of the Succession Act 1981 (Qld) and the specific procedures of the Brisbane Supreme Court.</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">💝</div>
+                    <h3>Compassionate Client Approach</h3>
+                    <p>We never lose sight of the fact that we are working with people during a period of grief. We pride ourselves on our empathetic communication and our ability to simplify complex legal jargon.</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">📊</div>
+                    <h3>Proven Track Record</h3>
+                    <p>We have successfully guided hundreds of clients through the estate administration process, from straightforward estates to highly complex, multi-faceted ones.</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">💰</div>
+                    <h3>Fixed-Fee Transparency</h3>
+                    <p>Where possible, we offer fixed-fee arrangements for our estate administration services. This provides you with cost certainty and peace of mind, eliminating unexpected bills.</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Dedicated Legal Partners</h3>
+                    <p>You will work directly with a experienced lawyer who will understand your case inside and out, ensuring consistency and a trusted relationship.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions for Brisbane Estate Administration</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">1. What is the difference between Probate and Letters of Administration?</div>
+                <p>Probate is granted when there is a valid Will and it appoints an executor. Letters of Administration are granted when there is no valid Will, and the court appoints an administrator (usually the next-of-kin) to manage the estate.</p>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">2. Is probate always required in Queensland?</div>
+                <p>No. Probate is typically required when the deceased owned assets solely in their name, such as real estate or significant share portfolios or bank accounts. For smaller estates held jointly (e.g., a joint bank account with a surviving spouse), probate may not be necessary. We can advise you on this during a consultation.</p>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">3. How long does the estate administration process take?</div>
+                <p>A straightforward estate with a valid Will can often be finalised within 6-9 months. More complex estates, or those involving disputes or difficult-to-sell assets, can take 12 months or longer. The process involves a mandatory 6-month "waiting period" from the date of death before final distribution can occur, to allow for any potential claims against the estate.</p>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">4. What are my duties as an executor?</div>
+                <p>Your primary duties are to protect the estate's assets, pay all valid debts and taxes, and distribute the remaining assets to the rightful beneficiaries according to the Will. This involves a high standard of care and legal responsibility.</p>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">5. What happens if a Will is contested?</div>
+                <p>If a Will is contested, the estate administration is typically put on hold ("stayed") until the dispute is resolved, either through negotiation, mediation, or a court decision. Our lawyers are highly experienced in both bringing and defending such claims.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div class="container">
+            <h2>What Our Clients Say</h2>
+            
+            <div class="testimonial">
+                <p>"After my father passed away, the responsibility of being his executor felt immense. Queensland Estate Lawyers guided me through every single step with incredible patience and clarity. They handled all the complex paperwork with the court and banks, which was a huge relief. I couldn't have done it without them."</p>
+                <div class="testimonial-author">- Sarah J., Brisbane</div>
+            </div>
+            
+            <div class="testimonial">
+                <p>"We needed to obtain Letters of Administration for my uncle's estate. The team was professional, efficient, and most importantly, kind. They explained everything in plain English and fixed their fees, so there were no surprises. Highly recommended."</p>
+                <div class="testimonial-author">- Michael T., Indooroopilly</div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Queensland Estate Lawyers. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
